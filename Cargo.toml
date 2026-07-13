@@ -1,0 +1,6 @@
+[package]
+name = "rust-quiz-cli-4610"
+version = "0.1.5"
+edition = "2021"
+
+[dependencies]
